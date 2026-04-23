@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder Website</title>
+</head>
+<body style="font-family: sans-serif;">
+    <div class="navbar">
+        <h3 class="logo-name">Healthy Recipe Finder</h3>
+        <nav class="">
+            <p class="nav-text-home">Home</p>
+            <p class="nav-text">About</p>
+            <p class="nav-text">Recipes</p>
+        </nav>
+        <button class="btn-home">Browse recipes</button>
+        <button class="btn-menu active"><img src="images/icons8-menu-50.png"></button>
+    </div>
+    <hr>
+    <div class="main-container">
+        <h1 class="main-text"><br class="healthy">Healthy meals, zero fuss</h1>
+        <p class="main-info-text">Discover eight quick, whole-food recipes that you can cook tonight no processed junk, no guesswork.</p>
+        <button class="btn">Start exploring</button>
+        <img src="images/woman-in-the-kitchen.avif" class="main-image">
+        <h1 class="what-text">What you'll get</h1>
+        <div class="three">
+            <div class="wfr">
+                <div class="white-box"></div>
+                <h2>Whole-food recipes</h2>
+                <p>Each dish uses everyday, unprocessed ingredients</p>
+            </div>
+            <div class="mf">
+                <div class="white-box"></div>
+                <h2>Minimum fuss</h2>
+                <p>All recipes are designed to make eating healthy qucik and easy</p>
+            </div>
+            <div class="sis">
+                <div class="white-box"></div>
+                <h2>Search in seconds</h2>
+                <p>Fitter by name or ingredient and jump straight to the recipe you need</p>
+            </div>
+        </div>
+        <hr>
+        <div class="container-img-text">
+            <div class="texts">
+                <h1 class="bfrl-text">Built for real life</h1>
+                <p class="cooking-text">Cooking shouldn't be complicated. These recipes come in under 30 minutes of active time, fit busy schedules, and taste good enough to repeat.</p>
+                <p class="whether-text">Whether you're new to the kitchen or just need fresh ideas, we've got you covered.</p>
+            </div>
+            <img class="img-cut-salad" src="images/cutting-salad.avif">
+        </div>
+        <div class="container-ready">
+            <h1>Ready to cook smarter?</h1>
+            <p>Hit the button, pick a recipe, and get dinner on the table-fast.</p>
+            <button class="btn">Browse recipes</button>
+        </div>
+        <div class="lower-navbar">
+            <p class="made-with">Made with ❤️ and 🥑</p>
+            <div class="icons-lower">
+                <img class="icon-lower" src="images/icons8-instagram-24.png">
+                <img class="icon-lower" src="images/icons8-butterfly-24.png">
+                <img class="icon-lower" src="images/icons8-tiktok-logo-24.png">
+            </div>
+        </div>
+    </div>
+    <style>
+        body {
+            background-color: rgb(246, 245, 241);
+            color: rgb(23, 58, 52);
+        }
+        .navbar {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 50px;
+        }
+        .active {
+            display: none;
+        }
+        .hidden {
+            display: none;
+        }
+        .nav-text {
+            font-size: 18px;
+        }
+        .nav-text-home {
+            font-size: 18px;
+            border-bottom: 3px solid orange;
+        }
+        .btn, .btn-home{
+            background-color: rgb(23, 58, 52);
+            color: white;
+            padding: 15px;
+            font-size: 18px;
+            border-radius: 8px;
+        }
+        .main-container {
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+            align-items: center;
+            padding-left: 150px;
+            padding-right: 150px;
+        }
+        .main-text{
+            font-size: 80px;
+        }
+        .main-info-text {
+            font-size: 20px;
+        }
+        .main-image {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .what-text {
+            font-size: 60px;
+        }
+        .three {
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            justify-content: space-evenly;
+        }
+        .white-box {
+            width: 50px;
+            height: 50px;
+            background-color: white;
+            border-radius: 10px;
+        }
+        .container-img-text {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        .img-cut-salad {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .container-ready {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(232, 237, 231);
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+        }
+        .lower-navbar {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+        hr {
+            opacity: 0.5;
+        }
+
+        @media screen and (max-width: 1200px) {
+            .main-container {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                align-items: center;
+                text-align: left;
+                padding-left: 50px;
+                padding-right: 50px;
+            }
+            .lower-navbar {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+            }
+            .container-img-text {
+                display: flex;
+                flex-direction: column;
+            }
+            .three {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                justify-content: space-evenly;
+            }
+            .container-ready {
+                text-align: center;
+            }
+            
+        }
+        @media screen and (max-width: 740px) {
+            .active {
+                display: flex;
+            }
+            .hidden {
+                display: none;
+            }
+            .rotate {
+                transform: rotate(90deg);
+                transition: 0.5s ease;
+            }
+            .btn-menu {
+                position: absolute;
+                right: 20px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 60px;
+                height: 60px;
+                background-color: transparent;
+                border: none;
+                transition: 0.5s ease;
+            }
+            nav {
+                position: absolute;
+                top: 50px;
+                right: 100px;
+                gap: 10px;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                background-color: white;
+                padding: 20px;
+                border-radius: 10px;
+                z-index: 10;
+                box-shadow: 0px 0px 14px -10px black;
+            }
+            .nav-text-home {
+                font-size: 18px;
+                border-bottom: 0px;
+            }
+            .btn-home{
+                background-color: rgb(23, 58, 52);
+                color: white;
+                padding: 15px;
+                font-size: 18px;
+                border-radius: 8px;
+            }
+            nav {
+                display: none;
+            }
+            nav.open {
+                display: flex;
+            }
+        }
+    </style>
+    <script>
+        const btnMenu = document.querySelector('.btn-menu');
+        const nav = document.querySelector('nav');
+        const navbar = document.querySelector('.navbar');
+        const btnHome = document.querySelector('.btn-home');
+        function handleResize() {
+            if (window.innerWidth <= 740) {
+                nav.appendChild(btnHome)
+            }
+        }
+        btnMenu.addEventListener('click', function() {
+            handleResize();
+            nav.appendChild(btnHome)
+            btnMenu.classList.toggle('rotate');
+            nav.classList.toggle('active');
+        })
+    </script>
+</body>
+</html>
