@@ -220,6 +220,13 @@
                 border: none;
                 transition: 0.5s ease;
             }
+            .btn-home{
+                background-color: rgb(23, 58, 52);
+                color: white;
+                padding: 15px;
+                font-size: 18px;
+                border-radius: 8px;
+            }
             nav {
                 position: absolute;
                 top: 50px;
@@ -238,13 +245,6 @@
                 font-size: 18px;
                 border-bottom: 0px;
             }
-            .btn-home{
-                background-color: rgb(23, 58, 52);
-                color: white;
-                padding: 15px;
-                font-size: 18px;
-                border-radius: 8px;
-            }
             nav {
                 display: none;
             }
@@ -260,12 +260,11 @@
         const btnHome = document.querySelector('.btn-home');
         function handleResize() {
             if (window.innerWidth <= 740) {
-                nav.appendChild(btnHome)
+                nav.append(btnHome)
             }
         }
+        handleResize();
         btnMenu.addEventListener('click', function() {
-            handleResize();
-            nav.appendChild(btnHome)
             btnMenu.classList.toggle('rotate');
             nav.classList.toggle('active');
         })
